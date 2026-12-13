@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="140" viewBox="0 0 880 140" role="img" aria-labelledby="t">
+<title id="t">xGaleno, Systems Engineering graduate</title>
+<style>
+.name { font: 600 34px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1F2328; letter-spacing: -0.5px; }
+.meta { font: 400 15px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #59636E; }
+.accent { fill: #C62828; }
+@media (prefers-color-scheme: dark) {
+.name { fill: #F0F6FC; }
+.meta { fill: #9198A1; }
+.accent { fill: #E5484D; }
+}
+</style>
+<rect class="accent" x="0" y="34" width="4" height="72"/>
+<text class="name" x="24" y="66">xGaleno</text>
+<text class="meta" x="24" y="98">Systems Engineering graduate <tspan class="accent">·</tspan> Python <tspan class="accent">·</tspan> JavaScript</text>
+</svg>
