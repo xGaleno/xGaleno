@@ -1,16 +1,19 @@
-## Hi there 👋
+<img src="header.svg" alt="xGaleno, Systems Engineering graduate" width="100%" />
 
-<!--
-**xGaleno/xGaleno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About
 
-Here are some ideas to get you started:
+Systems Engineering graduate building web applications with Python and JavaScript.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+| Project | Stack | Status |
+| :-- | :-- | :-- |
+| Sentiment Analysis | Python · Flask · Hugging Face Transformers · Firestore · JavaScript | Private repository |
+
+Sentiment analysis web application for a retail company.
+
+## Stack
+
+**Languages:** Python · JavaScript · HTML · CSS  
+**Frameworks and libraries:** Flask · Hugging Face Transformers  
+**Tools:** Git · Docker · Nginx · Firestore · Vercel
